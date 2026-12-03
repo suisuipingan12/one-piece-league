@@ -1,0 +1,492 @@
+{
+  "updated": "2026-12-03",
+  "source": "第四届拍卖名单定费截图 + 原有已核对拍卖起航分",
+  "formula": "起航分=1500+60×(定费−6); 初始赏金=15×2^((起航分−1500)/200) 亿; 已参赛使用现有 Glicko-2 日结算法; 未参赛不参与正式排名",
+  "scope": "分阶段录入，未读取清楚的图片行不新增档案。",
+  "confirmedCount": 65,
+  "rows": [
+    {
+      "gameId": "蓝风铃#94187",
+      "fee": 7,
+      "startRating": 1560,
+      "source": "existing verified fee prior"
+    },
+    {
+      "gameId": "良人与苦瓜大王#99293",
+      "fee": 8,
+      "startRating": 1620,
+      "source": "existing verified fee prior"
+    },
+    {
+      "gameId": "T1丨BUG#0520",
+      "fee": 6.5,
+      "startRating": 1530,
+      "source": "existing verified fee prior"
+    },
+    {
+      "gameId": "我等打野你在等啥#82687",
+      "fee": 6.5,
+      "startRating": 1530,
+      "source": "existing verified fee prior"
+    },
+    {
+      "gameId": "小刘可有可无#14489",
+      "fee": 7.5,
+      "startRating": 1590,
+      "source": "existing verified fee prior"
+    },
+    {
+      "gameId": "小薇来信#23949",
+      "fee": 6.5,
+      "startRating": 1530,
+      "source": "existing verified fee prior"
+    },
+    {
+      "gameId": "甜心奶糖酱丶#97558",
+      "fee": 5.5,
+      "startRating": 1470,
+      "source": "existing verified fee prior"
+    },
+    {
+      "gameId": "小鹿乱撞1th#16741",
+      "fee": 6,
+      "startRating": 1500,
+      "source": "existing verified fee prior"
+    },
+    {
+      "gameId": "满怀发烧情#38682",
+      "fee": 7,
+      "startRating": 1560,
+      "source": "existing verified fee prior"
+    },
+    {
+      "gameId": "焦泥座人金克斯#71580",
+      "fee": 6.5,
+      "startRating": 1530,
+      "source": "existing verified fee prior"
+    },
+    {
+      "gameId": "不将就#34291",
+      "fee": 7,
+      "startRating": 1560,
+      "source": "existing verified fee prior"
+    },
+    {
+      "gameId": "小薯咪#44539",
+      "fee": 3,
+      "startRating": 1320,
+      "source": "existing verified fee prior"
+    },
+    {
+      "gameId": "樱桃小丸犊子丶#80836",
+      "fee": 7.5,
+      "startRating": 1590,
+      "source": "existing verified fee prior"
+    },
+    {
+      "gameId": "糖炒苏沫沫#68583",
+      "fee": 7.5,
+      "startRating": 1590,
+      "source": "existing verified fee prior"
+    },
+    {
+      "gameId": "命定之死#71129",
+      "fee": 4.5,
+      "startRating": 1410,
+      "source": "existing verified fee prior"
+    },
+    {
+      "gameId": "听风讲她的故事#37523",
+      "fee": 6,
+      "startRating": 1500,
+      "source": "existing verified fee prior"
+    },
+    {
+      "gameId": "圆圆居#80711",
+      "fee": 3,
+      "startRating": 1320,
+      "source": "existing verified fee prior"
+    },
+    {
+      "gameId": "怎么会舍得放弃i#45111",
+      "fee": 5.5,
+      "startRating": 1470,
+      "source": "existing verified fee prior"
+    },
+    {
+      "gameId": "贪吃乌云#50063",
+      "fee": 5.5,
+      "startRating": 1470,
+      "source": "existing verified fee prior"
+    },
+    {
+      "gameId": "华浅儿#77827",
+      "fee": 7,
+      "startRating": 1560,
+      "source": "existing verified fee prior"
+    },
+    {
+      "gameId": "atgr1584#14177",
+      "fee": 3.5,
+      "startRating": 1350,
+      "source": "existing verified fee prior"
+    },
+    {
+      "gameId": "困了鱼#56417",
+      "fee": 4.5,
+      "startRating": 1410,
+      "source": "existing verified fee prior"
+    },
+    {
+      "gameId": "树中叶#85270",
+      "fee": 6,
+      "startRating": 1500,
+      "source": "existing verified fee prior"
+    },
+    {
+      "gameId": "不存在的麻衣学姐#22496",
+      "fee": 6,
+      "startRating": 1500,
+      "source": "existing verified fee prior"
+    },
+    {
+      "gameId": "uuu#0520",
+      "fee": 6,
+      "startRating": 1500,
+      "source": "existing verified fee prior"
+    },
+    {
+      "gameId": "Mochi#17985",
+      "fee": 6,
+      "startRating": 1500,
+      "source": "existing verified fee prior"
+    },
+    {
+      "gameId": "南京土菜主#37922",
+      "fee": 7,
+      "startRating": 1560,
+      "source": "existing verified fee prior"
+    },
+    {
+      "gameId": "花仙兽开花#5555",
+      "fee": 6,
+      "startRating": 1500,
+      "source": "existing verified fee prior"
+    },
+    {
+      "gameId": "摆烂就学刚子哥#34323",
+      "fee": 6,
+      "startRating": 1500,
+      "source": "existing verified fee prior"
+    },
+    {
+      "gameId": "vae#78484",
+      "fee": 6,
+      "startRating": 1500,
+      "source": "existing verified fee prior"
+    },
+    {
+      "gameId": "IvenivenIven#83132",
+      "fee": 6.5,
+      "startRating": 1530,
+      "source": "existing verified fee prior"
+    },
+    {
+      "gameId": "鸡蛋汉堡#25809",
+      "fee": 5.5,
+      "startRating": 1470,
+      "source": "existing verified fee prior"
+    },
+    {
+      "gameId": "风会代替我吧#20551",
+      "fee": 6.5,
+      "startRating": 1530,
+      "source": "existing verified fee prior"
+    },
+    {
+      "gameId": "菊花散一桌#23515",
+      "fee": 6,
+      "startRating": 1500,
+      "source": "existing verified fee prior"
+    },
+    {
+      "gameId": "小学生坑大神啦#17192",
+      "fee": 6,
+      "startRating": 1500,
+      "source": "existing verified fee prior"
+    },
+    {
+      "gameId": "几分丧#35130",
+      "fee": 5,
+      "startRating": 1440,
+      "source": "existing verified fee prior"
+    },
+    {
+      "gameId": "锐锐不雯#53416",
+      "fee": 5.5,
+      "startRating": 1470,
+      "source": "existing verified fee prior"
+    },
+    {
+      "gameId": "MMZ#16948",
+      "fee": 5.5,
+      "startRating": 1470,
+      "source": "existing verified fee prior"
+    },
+    {
+      "gameId": "一个养蝉的男人#72382",
+      "fee": 6,
+      "startRating": 1500,
+      "source": "existing verified fee prior"
+    },
+    {
+      "gameId": "Serein#20205",
+      "fee": 5,
+      "startRating": 1440,
+      "source": "existing verified fee prior"
+    },
+    {
+      "gameId": "樱花雨#99357",
+      "fee": 6,
+      "startRating": 1500,
+      "source": "existing verified fee prior"
+    },
+    {
+      "gameId": "贪睡小猫#23708",
+      "fee": 3.5,
+      "startRating": 1350,
+      "source": "existing verified fee prior"
+    },
+    {
+      "gameId": "你让我感到开心#88572",
+      "fee": 5.5,
+      "startRating": 1470,
+      "source": "existing verified fee prior"
+    },
+    {
+      "gameId": "糖炒黑子萌萌哒#79584",
+      "fee": 4.5,
+      "startRating": 1410,
+      "source": "existing verified fee prior"
+    },
+    {
+      "gameId": "薇薇简#73460",
+      "fee": 3.5,
+      "startRating": 1350,
+      "source": "existing verified fee prior"
+    },
+    {
+      "gameId": "爱吃芒果#88558",
+      "fee": 6.5,
+      "startRating": 1530,
+      "source": "screenshot cross-checked against match ID",
+      "group": "队长",
+      "row": 8
+    },
+    {
+      "gameId": "纯粹的不完整BB#37062",
+      "fee": 4,
+      "startRating": 1380,
+      "source": "screenshot cross-checked against match ID",
+      "group": "队长",
+      "row": 16
+    },
+    {
+      "gameId": "fishball#11381",
+      "fee": 8,
+      "startRating": 1620,
+      "source": "screenshot cross-checked against match ID",
+      "group": "成员",
+      "row": 1
+    },
+    {
+      "gameId": "Sober#45912",
+      "fee": 8,
+      "startRating": 1620,
+      "source": "screenshot cross-checked against match ID",
+      "group": "成员",
+      "row": 3
+    },
+    {
+      "gameId": "喵三三丶#61664",
+      "fee": 7.5,
+      "startRating": 1590,
+      "source": "screenshot cross-checked against match ID",
+      "group": "成员",
+      "row": 6
+    },
+    {
+      "gameId": "怪井迟#56078",
+      "fee": 7.5,
+      "startRating": 1590,
+      "source": "screenshot cross-checked against match ID",
+      "group": "成员",
+      "row": 7
+    },
+    {
+      "gameId": "水煮鱼#47194",
+      "fee": 7.5,
+      "startRating": 1590,
+      "source": "screenshot cross-checked against match ID",
+      "group": "成员",
+      "row": 9
+    },
+    {
+      "gameId": "愿你爱我岁岁年年#28949",
+      "fee": 7,
+      "startRating": 1560,
+      "source": "screenshot cross-checked against match ID",
+      "group": "成员",
+      "row": 21
+    },
+    {
+      "gameId": "叶云秋#49302",
+      "fee": 6.5,
+      "startRating": 1530,
+      "source": "screenshot cross-checked against match ID",
+      "group": "成员",
+      "row": 27
+    },
+    {
+      "gameId": "雨下一整晚#24031",
+      "fee": 6,
+      "startRating": 1500,
+      "source": "screenshot cross-checked against match ID",
+      "group": "成员",
+      "row": 51
+    },
+    {
+      "gameId": "半兽人的床边故事#32822",
+      "fee": 6,
+      "startRating": 1500,
+      "source": "screenshot cross-checked against match ID",
+      "group": "成员",
+      "row": 56
+    },
+    {
+      "gameId": "不失联的爱#12516",
+      "fee": 5.5,
+      "startRating": 1470,
+      "source": "screenshot cross-checked against match ID",
+      "group": "成员",
+      "row": 65
+    },
+    {
+      "gameId": "贪睡小鼠#48088",
+      "fee": 5.5,
+      "startRating": 1470,
+      "source": "screenshot cross-checked against match ID",
+      "group": "成员",
+      "row": 67
+    },
+    {
+      "gameId": "刘兮雅#22450",
+      "fee": 5.5,
+      "startRating": 1470,
+      "source": "screenshot cross-checked against match ID",
+      "group": "成员",
+      "row": 71
+    },
+    {
+      "gameId": "DeAnima#65439",
+      "fee": 5.5,
+      "startRating": 1470,
+      "source": "screenshot cross-checked against match ID",
+      "group": "成员",
+      "row": 74
+    },
+    {
+      "gameId": "Rue#00520",
+      "fee": 5.5,
+      "startRating": 1470,
+      "source": "screenshot cross-checked against match ID",
+      "group": "成员",
+      "row": 76
+    },
+    {
+      "gameId": "一大大怪将军一#84728",
+      "fee": 5.5,
+      "startRating": 1470,
+      "source": "screenshot cross-checked against match ID",
+      "group": "成员",
+      "row": 79
+    },
+    {
+      "gameId": "simplesage#7134",
+      "fee": 7,
+      "startRating": 1560,
+      "source": "user-confirmed screenshot",
+      "group": "成员",
+      "row": 25
+    },
+    {
+      "gameId": "7love#1210",
+      "fee": 6.5,
+      "startRating": 1530,
+      "source": "user-confirmed screenshot",
+      "group": "成员",
+      "row": 32
+    },
+    {
+      "gameId": "gemmasu#24290",
+      "fee": 6,
+      "startRating": 1500,
+      "source": "user-confirmed screenshot",
+      "group": "成员",
+      "row": 57
+    }
+  ],
+  "pendingImageRows": {
+    "captains": [
+      9,
+      10,
+      11,
+      12
+    ],
+    "members": [
+      4,
+      5,
+      11,
+      12,
+      13,
+      14,
+      15,
+      19,
+      20,
+      24,
+      28,
+      29,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      45,
+      52,
+      54,
+      55,
+      58,
+      60,
+      61,
+      62,
+      63,
+      64,
+      66,
+      72,
+      75,
+      80,
+      82,
+      85,
+      86,
+      87,
+      88,
+      92,
+      93,
+      94
+    ],
+    "substitutes": "截图下方替补名单不完整；待进一步核对。"
+  }
+}
